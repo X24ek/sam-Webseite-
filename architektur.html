@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060b13">
+<meta name="description" content="Wie S.A.M. technisch aufgebaut werden soll.">
+<title>Architektur — S.A.M.</title>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main><section class="pagehero container"><div class="kicker">KI-SYSTEM / ARCHITEKTUR</div><h1>Ein zentraler Core.<br><span class="grad">Modular im Aufbau.</span></h1><p class="lead">S.A.M. ist kein einzelnes KI-Modell. Es ist die KI-System, die Modelle, Agenten, Wissen, Werkzeuge und Benutzeroberfläche koordiniert.</p></section>
+<section class="section dark"><div class="container"><div class="arch"><div class="archmap"><div class="mono">BENUTZEROBERFLÄCHE</div><div class="node">COMMAND CENTER<small>Web · Dashboard · Chat · Tablet</small></div><div class="mono">↕</div><button class="node active" data-arch="core">S.A.M. CORE<small>Orchestrierung · Aufgaben · Rechte</small></button><div class="mono">↕</div><div class="children"><button class="node" data-arch="brain">◈ BRAIN<small>Wissen</small></button><button class="node" data-arch="agents">◇ AGENTS<small>Ausführung</small></button><button class="node" data-arch="tools">⌘ TOOLS<small>Schnittstellen</small></button><button class="node" data-arch="flows">⟲ FLOWS<small>Automationen</small></button></div><p class="mono">DATEN · DIENSTE · LOKALE / EXTERNE MODELLE</p></div><aside class="archinfo"><div class="kicker">SYSTEM / COMPONENT</div><h3 id="arch-title">S.A.M. Core</h3><p id="arch-copy">Zentrale Steuerung und Orchestrierung. Das Backend nutzt FastAPI; erste Aufgaben- und Agentenmodelle sowie API-Authentifizierung sind vorhanden.</p><span class="tag built" id="arch-status">TECHNISCHE BASIS VORHANDEN</span></aside></div>
+<div class="notice">Vereinfachte Zielarchitektur. Nicht alle dargestellten Komponenten sind bereits vollständig implementiert oder verbunden.</div></div></section>
+<section class="section container"><div class="section-head"><div class="kicker">TECHNOLOGIE-STACK</div><h2>Die technische <span class="grad">Basis.</span></h2></div><div class="cards"><article class="card"><h3>FastAPI</h3><p>Backend und API. Hier laufen zentrale Anfragen und Steuerungsfunktionen zusammen.</p></article><article class="card"><h3>PostgreSQL</h3><p>Datenbank für strukturierte Informationen wie Agenten und Aufgaben.</p></article><article class="card"><h3>Docker</h3><p>Dienste werden in Containern betrieben, damit sie getrennt und reproduzierbar laufen.</p></article><article class="card"><h3>n8n</h3><p>Automatisierung und Verbindung externer Dienste über Workflows.</p></article><article class="card"><h3>KI-Modelle</h3><p>Modelle liefern Sprachverständnis und Generierung. S.A.M. soll Modelle austauschbar nutzen können.</p></article><article class="card"><h3>Eigene Hardware</h3><p>Langfristiges Ziel ist ein selbst gehosteter Betrieb, damit Daten und Dienste möglichst unter eigener Kontrolle bleiben.</p></article></div></section></main>
+<div id="site-footer"></div>
+<script src="assets/js/site.js"></script>
+</body></html>
